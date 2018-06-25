@@ -1,0 +1,24 @@
+Overview: InstaBook is a search engine for books
+Technologies used: MEAN STACK
+
+1.   Installing and running the angular front end
+a.   Clone the repo using
+      git clone https://github.com/vigneshnadar/InstaBook.git
+
+b.    go to project folder in terminal and type 'npm install'
+      this installs all the dependencies
+c.   To start the application type 'ng serve'
+d.   Open the application in your browser
+     http://localhost:4200/
+
+
+2. Installing the nodejs and mongoose backend
+a.   git clone https://github.com/vigneshnadar/InstaBook-Server.git
+b.    go to project folder in terminal and type 'npm install'
+      this installs all the dependencies
+c.   To start the application type 'node serve.js'
+d. The server will be listening on port 4000
+   http://localhost:4000/
+
+
+
