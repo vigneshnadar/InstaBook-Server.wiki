@@ -20,5 +20,10 @@ c.   To start the application type 'node serve.js'
 d. The server will be listening on port 4000
    http://localhost:4000/
 
+DB SCRIPTS: MONGODB
+1. In the terminal type mongod
+2. Start an instance by typing mongo
+3. use course-manager-db
+
 
 
