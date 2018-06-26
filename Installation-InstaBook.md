@@ -24,6 +24,12 @@ DB SCRIPTS: MONGODB
 1. In the terminal type mongod
 2. Start an instance by typing mongo
 3. use course-manager-db
+4. Scripts to insert user roles
+db.user.insert({'username': 'alice', 'password': 'alice','admin':false,'isauthor':false})
+db.user.insert({'username': 'bob', 'password': 'bob','admin':false,'isauthor':false})
+db.user.insert({'username': 'charlie', 'password': 'charlie','admin':false,'isauthor':true})
+db.user.insert({'username': 'dan', 'password': 'dan','admin':false,'isauthor':false})
+db.user.insert({'username': 'admin', 'password': 'admin','admin':true,'isauthor':false})
 
 
 
